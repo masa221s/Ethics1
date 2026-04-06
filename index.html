@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Disability Models | Complete Academic Guide</title>
+  <!-- Google Fonts: Clean & Luxurious -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (Free Icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f8fafd;
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      color: #1a2c3e;
+      line-height: 1.5;
+      padding: 2rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    /* Elegant header section */
+    .hero-section {
+      text-align: center;
+      margin-bottom: 3rem;
+      position: relative;
+    }
+    .hero-section h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      background: linear-gradient(130deg, #1F3A5F, #2E5A88, #1F3A5F);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .hero-sub {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #4a627a;
+      border-bottom: 2px solid #cbdde9;
+      display: inline-block;
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .accent-badge {
+      background: #e9f0f5;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1f4e7a;
+      margin-top: 0.5rem;
+    }
+
+    /* 3-column definition grid */
+    .def-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.8rem;
+      margin-bottom: 3rem;
+    }
+    .def-card {
+      background: #ffffff;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s;
+      border: 1px solid #eef2f8;
+    }
+    .def-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 32px -12px rgba(0, 0, 0, 0.12);
+    }
+    .def-icon {
+      font-size: 2.2rem;
+      color: #2a5f8a;
+      margin-bottom: 1rem;
+    }
+    .def-card h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.2px;
+    }
+    .def-card p {
+      color: #2c3e4e;
+      margin-bottom: 0.75rem;
+    }
+    .arabic-note {
+      font-family: 'Cairo', sans-serif;
+      background: #f5f9ff;
+      padding: 0.6rem 0.8rem;
+      border-radius: 1rem;
+      font-size: 0.85rem;
+      color: #1a4c74;
+      border-right: 3px solid #7fa1c3;
+      margin-top: 0.5rem;
+    }
+
+    /* Models section title */
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 2.5rem 0 1.5rem 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-left: 5px solid #2a5f8a;
+      padding-left: 1.2rem;
+    }
+    .section-title i {
+      color: #2a5f8a;
+      font-size: 1.8rem;
+    }
+
+    /* Models grid (5 cards) */
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .model-card {
+      background: #ffffff;
+      border-radius: 1.8rem;
+      overflow: hidden;
+      box-shadow: 0 15px 30px -12px rgba(0, 0, 0, 0.08);
+      transition: all 0.25s;
+      border: 1px solid #eef2f0;
+      display: flex;
+      flex-direction: column;
+    }
+    .model-card:hover {
+      box-shadow: 0 25px 40px -14px rgba(0, 0, 0, 0.15);
+    }
+    .card-header {
+      padding: 1.4rem 1.5rem 0.8rem 1.5rem;
+      border-bottom: 3px solid;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .card-header i {
+      font-size: 2rem;
+    }
+    .card-header h3 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    .card-content {
+      padding: 1.2rem 1.5rem 1.5rem;
+      flex: 1;
+    }
+    .model-sub {
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      background: #ecf3f9;
+      display: inline-block;
+      padding: 0.2rem 0.7rem;
+      border-radius: 20px;
+      margin-bottom: 0.8rem;
+    }
+    .point-list {
+      list-style: none;
+      margin: 0.8rem 0;
+    }
+    .point-list li {
+      margin-bottom: 0.6rem;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .point-list li i {
+      margin-top: 0.2rem;
+      font-size: 0.8rem;
+      color: #2a5f8a;
+      width: 1.2rem;
+    }
+    .strength-text {
+      color: #1f7840;
+      font-weight: 600;
+      margin-top: 0.5rem;
+    }
+    .weakness-text {
+      color: #b13e3e;
+      font-weight: 600;
+      margin-top: 0.3rem;
+    }
+    .example-box {
+      background: #f9fafc;
+      border-radius: 1rem;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.85rem;
+      margin-top: 0.8rem;
+      border-left: 3px solid #acc9e0;
+    }
+    /* model-specific border colors */
+    .medical-border { border-bottom-color: #2c6e9e; }
+    .social-border { border-bottom-color: #2b8c5e; }
+    .biopsycho-border { border-bottom-color: #8b5cf6; }
+    .charity-border { border-bottom-color: #e67e22; }
+    .rights-border { border-bottom-color: #c0392b; }
+
+    /* ICF premium section */
+    .icf-premium {
+      background: linear-gradient(115deg, #ffffff 0%, #f5f2fc 100%);
+      border-radius: 2rem;
+      padding: 2rem;
+      margin: 2rem 0;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.04);
+      border: 1px solid #e9e3f5;
+    }
+    .icf-title {
+      font-size: 1.9rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 1.2rem;
+    }
+    .icf-components {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin: 1.5rem 0;
+    }
+    .comp-card {
+      background: white;
+      border-radius: 1.2rem;
+      padding: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+      border: 1px solid #e9e9ef;
+    }
+    .factor-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .factor-badge {
+      background: #eef3fc;
+      border-radius: 40px;
+      padding: 0.3rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    /* Therapist role box */
+    .therapist-role {
+      background: #1e2f3f;
+      border-radius: 2rem;
+      padding: 2rem;
+      margin: 2rem 0;
+      color: #f0f6fe;
+    }
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.2rem;
+    }
+    .role-item {
+      background: #2c4053;
+      border-radius: 1.2rem;
+      padding: 0.8rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .role-item i {
+      font-size: 1.4rem;
+      color: #9bc2e6;
+    }
+
+    /* references + footer */
+    .ref-section {
+      background: #ecf3f9;
+      border-radius: 1.5rem;
+      padding: 1.2rem 1.8rem;
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+    .footer-signature {
+      text-align: center;
+      margin-top: 3rem;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 500;
+      background: #e2eaf1;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 0.7rem 2rem;
+      border-radius: 50px;
+      color: #1e3a5f;
+    }
+    hr {
+      margin: 1rem 0;
+      border: none;
+      height: 1px;
+      background: linear-gradient(90deg, #cbdde9, transparent);
+    }
+    @media (max-width: 700px) {
+      body { padding: 1rem; }
+      .hero-section h1 { font-size: 2.2rem; }
+      .section-title { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  
+  <!-- Hero -->
+  <div class="hero-section">
+    <h1>Disability Models & ICF Framework</h1>
+    <div class="hero-sub">Medical · Social · Biopsychosocial (ICF) · Charitable · Human Rights</div>
+    <div class="accent-badge">
+      <i class="fas fa-university"></i> <span>Complete exam-oriented summary | English + Arabic notes</span>
+    </div>
+  </div>
+
+  <!-- Essential Definitions (Rehab, Disability, Model) -->
+  <div class="def-grid">
+    <div class="def-card">
+      <div class="def-icon"><i class="fas fa-hand-holding-medical"></i></div>
+      <h3>Rehabilitation (WHO)</h3>
+      <p>“Interventions designed to optimize functioning and reduce disability in individuals with health conditions, in interaction with their environment.” Primary goal: regain, maintain or improve functioning for an independent and fulfilling life.</p>
+      <div class="arabic-note"><i class="fas fa-language"></i> التأهيل: مجموعة تدخلات لتحسين الأداء وتقليل الإعاقة عبر التفاعل مع البيئة، بهدف حياة مستقلة ومرضية.</div>
+    </div>
+    <div class="def-card">
+      <div class="def-icon"><i class="fas fa-universal-access"></i></div>
+      <h3>Disability (UN CRPD)</h3>
+      <p>Long-term physical, mental, intellectual or sensory impairments which, in interaction with various barriers, may hinder full and effective participation in society on an equal basis with others.</p>
+      <div class="arabic-note"><i class="fas fa-balance-scale"></i> الإعاقة: إعاقات طويلة الأمد تتفاعل مع عوائق مجتمعية مما يعيق المشاركة الكاملة.</div>
+    </div>
+    <div class="def-card">
+      <div class="def-icon"><i class="fas fa-cubes"></i></div>
+      <h3>What is a "Model"?</h3>
+      <p>Conceptual framework that explains causes of disability, guides support, and defines the role of rehabilitation professionals. It shapes policy, research, service delivery, and public attitudes.</p>
+      <div class="arabic-note"><i class="fas fa-diagram-project"></i> النموذج: إطار نظري يحدد أسباب الإعاقة وكيفية الدعم ودور المعالج، ويؤثر على السياسات والمواقف.</div>
+    </div>
+  </div>
+
+  <!-- MODELS SECTION -->
+  <div class="section-title">
+    <i class="fas fa-shapes"></i> <span>Key Disability Models</span>
+  </div>
+  <div class="models-grid">
+    
+    <!-- Medical Model -->
+    <div class="model-card">
+      <div class="card-header medical-border">
+        <i class="fas fa-stethoscope" style="color: #2c6e9e;"></i>
+        <h3>Medical Model</h3>
+      </div>
+      <div class="card-content">
+        <div class="model-sub"><i class="far fa-dot-circle"></i> Disability = individual impairment</div>
+        <ul class="point-list">
+          <li><i class="fas fa-procedures"></i> Disability results from physical/mental limitations, seen as “problem in body” to be treated/fixed.</li>
+          <li><i class="fas fa-syringe"></i> Focus on curing or managing illness medically; ignores social/environmental factors.</li>
+          <li><i class="fas fa-wheelchair"></i> Example: Person with paraplegia – seen as someone who cannot walk, needs treatment to become mobile.</li>
+          <li><i class="fas fa-brain"></i> Stroke rehab: only physical exercises, no psychological or environmental consideration.</li>
+        </ul>
+        <div class="strength-text"><i class="fas fa-thumbs-up"></i> Strength: Provides necessary medical/therapeutic interventions, improves health & QoL.</div>
+        <div class="weakness-text"><i class="fas fa-thumbs-down"></i> Weakness: Ignores social context and environmental barriers.</div>
+        <div class="example-box"><i class="fas fa-clinic-medical"></i> <strong>Example:</strong> 65-year stroke patient – physiotherapy on strength/balance only, misses psychological impact.</div>
+      </div>
+    </div>
+
+    <!-- Social Model -->
+    <div class="model-card">
+      <div class="card-header social-border">
+        <i class="fas fa-users" style="color: #2b8c5e;"></i>
+        <h3>Social Model</h3>
+      </div>
+      <div class="card-content">
+        <div class="model-sub"><i class="fas fa-chalkboard-user"></i> Barriers disable, not impairment</div>
+        <ul class="point-list">
+          <li><i class="fas fa-building"></i> Disability caused by societal barriers (physical: lack of ramps; attitudinal: stereotypes).</li>
+          <li><i class="fas fa-university"></i> Example: Deaf student struggling because no captions/interpreter – solution = accessible policies.</li>
+          <li><i class="fas fa-wheelchair"></i> Person in wheelchair not disabled by condition but by lack of elevators/ramps.</li>
+          <li><i class="fas fa-hand-fist"></i> Removing barriers creates equality, independence, choice and control.</li>
+        </ul>
+        <div class="strength-text"><i class="fas fa-star-of-life"></i> Strength: Promotes inclusivity, empowerment, systemic change.</div>
+        <div class="weakness-text"><i class="fas fa-exclamation-triangle"></i> Weakness: May overlook individual medical needs (e.g., hearing aids, medical rehab).</div>
+        <div class="example-box"><i class="fas fa-graduation-cap"></i> <strong>Example:</strong> University student with hearing impairment – problem = lack of interpreters/captions, not the impairment itself.</div>
+      </div>
+    </div>
+
+    <!-- Biopsychosocial (ICF) -->
+    <div class="model-card">
+      <div class="card-header biopsycho-border">
+        <i class="fas fa-brain" style="color: #8b5cf6;"></i>
+        <h3>Biopsychosocial</h3>
+      </div>
+      <div class="card-content">
+        <div class="model-sub"><i class="fas fa-chart-line"></i> ICF Model (WHO 2001)</div>
+        <ul class="point-list">
+          <li><i class="fas fa-flask"></i> Introduced by George Engel (1977) – alternative to biomedical model.</li>
+          <li><i class="fas fa-globe"></i> Combines biological, psychological & social factors; dynamic interaction between body functions, activities, participation, personal & environmental factors.</li>
+          <li><i class="fas fa-handicap"></i> Disability umbrella: Impairments + Activity limitations + Participation restrictions.</li>
+          <li><i class="fas fa-chart-simple"></i> Two patients with same diagnosis: treatment differs due to personal/social/psychological context.</li>
+        </ul>
+        <div class="example-box"><i class="fas fa-spine"></i> <strong>Example:</strong> Chronic back pain – physiotherapy plus mental well-being, social support, fear-of-movement addressed.</div>
+      </div>
+    </div>
+
+    <!-- Charitable Model -->
+    <div class="model-card">
+      <div class="card-header charity-border">
+        <i class="fas fa-hand-holding-heart" style="color: #e67e22;"></i>
+        <h3>Charity Model</h3>
+      </div>
+      <div class="card-content">
+        <div class="model-sub"><i class="fas fa-dove"></i> Pity & dependency</div>
+        <ul class="point-list">
+          <li><i class="fas fa-tv"></i> Views disabled people as needing pity and charity rather than rights and independence.</li>
+          <li><i class="fas fa-hand-sparkles"></i> Promotes dependency, centers non-disabled as “doing good”.</li>
+          <li><i class="fas fa-frown"></i> Undermines autonomy and disability pride.</li>
+          <li><i class="fas fa-chart-simple"></i> Example: Fundraising campaigns depicting helpless individuals instead of capable members of society.</li>
+        </ul>
+        <div class="weakness-text"><i class="fas fa-exclamation-circle"></i> Criticized for reinforcing dependency, not empowerment.</div>
+      </div>
+    </div>
+
+    <!-- Human Rights Model -->
+    <div class="model-card">
+      <div class="card-header rights-border">
+        <i class="fas fa-scale-balanced" style="color: #c0392b;"></i>
+        <h3>Rights-Based Model</h3>
+      </div>
+      <div class="card-content">
+        <div class="model-sub"><i class="fas fa-gavel"></i> Equality, dignity, anti-discrimination</div>
+        <ul class="point-list">
+          <li><i class="fas fa-briefcase"></i> Emphasizes disability as a human rights issue: equal access to healthcare, employment, education.</li>
+          <li><i class="fas fa-school"></i> Advocates for legal protections, inclusion policies, and barrier removal.</li>
+          <li><i class="fas fa-people-arrows"></i> Shifts from medical/charity to civil rights and participation.</li>
+        </ul>
+        <div class="example-box"><i class="fas fa-building"></i> <strong>Example:</strong> Ensuring accessible public buildings, inclusive employment laws, and reasonable accommodations.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ICF IN DEPTH (complete WHO framework) -->
+  <div class="icf-premium">
+    <div class="icf-title">
+      <i class="fas fa-diagram-project" style="color: #8b5cf6;"></i>
+      <span>International Classification of Functioning, Disability and Health (ICF) — WHO 2001</span>
+    </div>
+    <p><strong>Standard language & framework</strong> for describing health and disability. It recognises the role of environmental factors and the dynamic interaction between health conditions and context.</p>
+    <div class="icf-components">
+      <div class="comp-card"><i class="fas fa-brain"></i> <strong>Impairment</strong><br>Problem in body function or structure (e.g., muscle weakness).</div>
+      <div class="comp-card"><i class="fas fa-person-walking"></i> <strong>Activity Limitation</strong><br>Difficulty executing a task or action.</div>
+      <div class="comp-card"><i class="fas fa-handshake"></i> <strong>Participation Restriction</strong><br>Problem experienced in involvement in life situations.</div>
+    </div>
+    <div><i class="fas fa-user-check"></i> <strong>Personal factors:</strong> gender, attitude toward health, socioeconomic status, education, self-confidence, optimism, connectedness.</div>
+    <div class="factor-row">
+      <span class="factor-badge"><i class="fas fa-venus-mars"></i> Gender</span>
+      <span class="factor-badge"><i class="fas fa-graduation-cap"></i> Education</span>
+      <span class="factor-badge"><i class="fas fa-chart-line"></i> Rich/Poor</span>
+      <span class="factor-badge"><i class="fas fa-smile"></i> Optimism</span>
+      <span class="factor-badge"><i class="fas fa-globe"></i> Connected/Isolated</span>
+    </div>
+    <div><i class="fas fa-city"></i> <strong>Environmental factors:</strong> accessibility of environment, legal/policy, socioeconomic context, services, attitudes.</div>
+    <div class="factor-row">
+      <span class="factor-badge"><i class="fas fa-wheelchair"></i> Accessibility</span>
+      <span class="factor-badge"><i class="fas fa-gavel"></i> Legal/Policy</span>
+      <span class="factor-badge"><i class="fas fa-chart-pie"></i> Socioeconomic</span>
+      <span class="factor-badge"><i class="fas fa-hospital-user"></i> Services</span>
+    </div>
+    <div class="arabic-note" style="margin-top: 1rem;"><i class="fas fa-language"></i> التصنيف الدولي للوظائف: تفاعل ديناميكي بين وظائف الجسم، الأنشطة، المشاركة، والعوامل الشخصية والبيئية. الإعاقة مصطلح شامل للإعاقات، القيود النشاطية، ومحدوديات المشاركة.</div>
+    <hr>
+    <div><i class="fas fa-chart-simple"></i> <strong>Why ICF is crucial in rehabilitation:</strong></div>
+    <ul style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px,1fr)); gap: 0.5rem; margin-top: 0.8rem;">
+      <li><i class="fas fa-check-circle"></i> Holistic approach (biopsychosocial)</li>
+      <li><i class="fas fa-user-md"></i> Patient-centered care</li>
+      <li><i class="fas fa-comments"></i> Interdisciplinary communication</li>
+      <li><i class="fas fa-chart-line"></i> Outcome measurement & quality of life</li>
+      <li><i class="fas fa-universal-access"></i> Supports rights of persons with disabilities by highlighting barriers</li>
+    </ul>
+  </div>
+
+  <!-- Shift from medical to psychosocial & psychological factors -->
+  <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.8rem 0;">
+    <div style="flex:1; background: #ffffff; border-radius: 1.5rem; padding: 1.2rem; border: 1px solid #e2edf7;">
+      <i class="fas fa-chart-line" style="color:#1f6392;"></i> <strong>Historical shift: Medical → Biopsychosocial</strong>
+      <p>Medical model dominated before late 20th century. Biopsychosocial emerged in late 1970s (Engel). ICF (2001) exemplifies modern paradigm, widely used in rehab, research & policy.</p>
+      <div class="arabic-note">التحول من النموذج الطبي إلى النفسي-الاجتماعي في السبعينيات، وأصبح ICF هو النموذج المعاصر.</div>
+    </div>
+    <div style="flex:1; background: #ffffff; border-radius: 1.5rem; padding: 1.2rem; border: 1px solid #e2edf7;">
+      <i class="fas fa-heartbeat"></i> <strong>Psychological influence on physical measures</strong>
+      <p>Fear of movement, lack of motivation, low self-confidence affect physical outcome measures. Therapists must use PROMs, education, and proper communication to capture the whole picture.</p>
+      <div class="arabic-note">الخوف من الحركة ونقص الدافع يؤثران على القياسات الجسدية، لذا نحتاج تقييم نفسي واجتماعي.</div>
+    </div>
+  </div>
+
+  <!-- Therapist Role (detailed from PDF pages 37-39) -->
+  <div class="therapist-role">
+    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 0.8rem;">
+      <i class="fas fa-user-md" style="font-size: 2rem;"></i>
+      <h2 style="font-weight: 700; margin:0;">The Role of the Rehabilitation Professional</h2>
+    </div>
+    <div class="role-grid">
+      <div class="role-item"><i class="fas fa-hand-holding-heart"></i> Provide better, patient-centered care</div>
+      <div class="role-item"><i class="fas fa-ban"></i> Identify and remove barriers in healthcare & society</div>
+      <div class="role-item"><i class="fas fa-fist-raised"></i> Advocate for equal rights and accessibility</div>
+      <div class="role-item"><i class="fas fa-globe"></i> Recognise disability as medical + social + psychological + environmental</div>
+    </div>
+    <p style="margin-top: 1.2rem;"><i class="fas fa-quote-left"></i> As a therapist, adopt a holistic approach integrating the biopsychosocial model while advocating for accessibility and rights to promote full participation in society for people with disabilities.</p>
+    <div class="arabic-note" style="background:#2d4055; color:#fff; margin-top: 1rem;">دور المعالج: نموذج شامل، إزالة الحواجز، الدعوة للحقوق، وتطبيق ICF لتحقيق المشاركة الكاملة.</div>
+  </div>
+
+  <!-- Additional info: charity critique, rights-based, UN definition already present, plus references -->
+  <div class="ref-section">
+    <i class="fas fa-book-open"></i> <strong>References & further resources</strong><br>
+    Scoping models and theories of disability; Implications for public health research (scoping study & evidence synthesis); NCBI Bookshelf; Youth Affairs Council Victoria | Four models of disability; Rehab U Practice Solutions; WHO ICF framework.<br>
+    <i class="fab fa-youtube"></i> <strong>Recommended videos:</strong> “We need to talk about disability”, “Models of Disability”, “The Social Model of Disability”.
+    <hr>
+    <div><i class="fas fa-info-circle"></i> All core content derived from the provided PDF: definitions of rehabilitation, disability models (Medical, Social, Biopsychosocial/ICF, Charitable, Human Rights), ICF components, personal/environmental factors, therapist role, shift from medical to psychosocial, and examples (stroke, deaf student, wheelchair access).</div>
+  </div>
+
+  <!-- Footer with designer name (no emojis) -->
+  <div class="footer-signature">
+    <i class="fas fa-code"></i> تم تصميم الموقع بواسطة ماسه المحاسنة <i class="fas fa-pen-fancy"></i>
+  </div>
+</div>
+</body>
+</html>
